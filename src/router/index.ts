@@ -32,6 +32,11 @@ const routes: RouteRecordRaw[] = [
     name: 'IconDemo',
     component: () => import('../views/IconDemo.vue'),
   },
+  {
+    path: '/antd',
+    name: 'AntDesignDemo',
+    component: () => import('../views/AntDesignDemo.vue'),
+  },
   // 404 页面
   {
     path: '/:pathMatch(.*)*',

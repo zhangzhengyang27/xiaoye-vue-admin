@@ -27,6 +27,13 @@
             <i class="ri-information-line"></i>
             <span>关于</span>
           </router-link>
+          <router-link
+            to="/antd"
+            class="flex items-center space-x-2 text-gray-600 hover:text-green-500 transition-colors"
+          >
+            <i class="ri-layout-grid-line"></i>
+            <span>组件</span>
+          </router-link>
           <div class="relative group">
             <button
               class="flex items-center space-x-2 text-gray-600 hover:text-green-500 transition-colors"

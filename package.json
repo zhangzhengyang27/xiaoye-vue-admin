@@ -16,6 +16,7 @@
     "commit": "git-cz"
   },
   "dependencies": {
+    "@ant-design/icons-vue": "^7.0.1",
     "normalize.css": "^8.0.1",
     "pinia": "^3.0.4",
     "remixicon": "^4.7.0",

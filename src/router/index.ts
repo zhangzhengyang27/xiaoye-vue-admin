@@ -17,6 +17,21 @@ const routes: RouteRecordRaw[] = [
     name: 'Login',
     component: () => import('../views/login/login.vue'),
   },
+  {
+    path: '/icons/remix',
+    name: 'RemixIcons',
+    component: () => import('../views/icons/RemixIcons.vue'),
+  },
+  {
+    path: '/icons/ant',
+    name: 'AntIcons',
+    component: () => import('../views/icons/AntIcons.vue'),
+  },
+  {
+    path: '/icons/demo',
+    name: 'IconDemo',
+    component: () => import('../views/IconDemo.vue'),
+  },
   // 404 页面
   {
     path: '/:pathMatch(.*)*',

@@ -1,7 +1,20 @@
 import { defineConfig } from 'vite'
 import vue from '@vitejs/plugin-vue'
+import { resolve } from 'path'
+import tailwindcss from '@tailwindcss/vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  plugins: [vue()],
+  plugins: [vue(), tailwindcss()],
+  resolve: {
+    alias: {
+      '@': resolve(__dirname, 'src'),
+      '@components': resolve(__dirname, 'src/components'),
+      '@views': resolve(__dirname, 'src/views'),
+      '@assets': resolve(__dirname, 'src/assets'),
+      '@utils': resolve(__dirname, 'src/utils'),
+      '@stores': resolve(__dirname, 'src/stores'),
+      '@router': resolve(__dirname, 'src/router'),
+    },
+  },
 })

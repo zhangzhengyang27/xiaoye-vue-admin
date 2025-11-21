@@ -30,6 +30,7 @@ export default [
       // 可在此补充团队自定义规则，例如：
       // "@typescript-eslint/no-unused-vars": ["error", { argsIgnorePattern: "^_" }]
       'vue/multi-word-component-names': 'off',
+      'vue/attributes-order': 'off'
     },
   },
   eslintConfigPrettier,

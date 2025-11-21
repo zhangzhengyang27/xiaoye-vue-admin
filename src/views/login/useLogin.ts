@@ -37,9 +37,7 @@ export function useLoginState() {
   return { setLoginState, getLoginState, handleBackLogin }
 }
 
-/**
- * 统一封装表单校验，避免组件重复编写逻辑
- */
+/** 统一封装表单校验，避免组件重复编写逻辑 */
 export function useFormValid<T extends object = Recordable>(formRef: Ref<FormInstance | null>) {
   /** 暴露 ant-design-vue 的 validate 方法，如果表单尚未挂载，则返回 resolved Promise 避免调用方出错 */
   const validate = computed(() => {
